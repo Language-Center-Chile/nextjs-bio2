@@ -5,11 +5,11 @@ import { FaCheckCircle, FaChevronDown, FaChevronUp } from 'react-icons/fa';
 
 export default function DiagnosticPricing() {
   const starterCheckoutUrl =
-    'https://www.flow.cl/app/web/pagarBtnPago.php?token=v7526ff1ec2707bb0f0fd9414568d37b4a895be6';
+    'https://www.flow.cl/btn.php?token=wca7d010937a1574f75ab75fd9ad972eef71486c';
   const proCheckoutUrl =
-    'https://www.flow.cl/btn.php?token=e6397bc248704bcf10bec67e5b66e13e48f3c770';
+    'https://www.flow.cl/btn.php?token=c84677391c60dcd1922b570f6b9a32c34025f7dd';
   const businessCheckoutUrl =
-    'https://www.flow.cl/btn.php?token=eacef2b537ca2e532165974b8290934744f75e88';
+    'https://www.flow.cl/btn.php?token=y89f4b0571e58ff9587ee81c30c2fc5f94bfaad0';
 
   return (
     <section className="py-20 bg-[#0F1115] text-white">
